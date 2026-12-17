@@ -205,6 +205,10 @@ const out = {
   feats, vmr: +vmr.toFixed(2), hotType, coldType, gap: r4(hotType.rr / coldType.rr - 1), pickerRule,
   phys, perNumCI: r4(perNumCI),
   dist, tail30: { obs: tail30.obs, exp: +tail30.exp.toFixed(3), ratio: Math.round(tail30.obs / tail30.exp) }, top, maxW: top[0].w, maxWDraw: top[0].draw,
+  scanPref: {
+    le31: [RR('', r => r.f.le31 === 6), RR('', r => r.f.le31 === 5), RR('', r => r.f.le31 === 4), RR('', r => r.f.le31 === 3), RR('', r => r.f.le31 <= 2)],
+    sum: feats.slice(0, 5), spread: feats.slice(5, 8), run: feats.slice(8, 10), adj: slip,
+  },
   slip, widths, width7: { p: r4(widths.find(w => w.W === 7).p), bonf: r4(Math.min(1, widths.find(w => w.W === 7).p * widths.length)) }, phr,
 };
 

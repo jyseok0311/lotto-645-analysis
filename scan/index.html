@@ -420,6 +420,12 @@ async function loadData(){
     BYROUND = new Map(DRAWS.map(d=>[d.round,d]));
     const srows = splitCSV(b); srows.shift();
     srows.forEach(r=>{ if(r.length>=6) NUMPREF.set(+r[0], +r[5]); });
+    try{
+      const an = await fetch("../data/analysis.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); });
+      PREF.forEach(f=>{ const src = an.scanPref && an.scanPref[f.key];
+        if(src && src.length===f.rows.length) f.rows.forEach((row,i)=>{ if(src[i].rr){ row.v=src[i].rr; row.p=src[i].p; row.n=src[i].n; } }); });
+      if(an.hotType && an.coldType){ ANCHOR.hot=+an.hotType.rr.toFixed(3); ANCHOR.cold=+an.coldType.rr.toFixed(3); ANCHOR.gap=an.gap; }
+    }catch(e){ /* 분석 파일을 못 읽으면 기본 계수로 동작 */ }
     DATA_OK = true;
     $("#dbState").textContent = DRAWS.length.toLocaleString()+"회차 적재 완료";
   }catch(e){
@@ -481,7 +487,8 @@ const PREF = [
       {t:"3쌍 이상", v:1.096, p:0.0074, n:93,  ok:a=>a>=3}
     ], val:p=>p.adj }
 ];
-/* 리포트 2부 【5】의 결합 측정치 — 개별 요인을 곱하지 않고 현실적인 범위를 잡아 주는 닻 */
+/* 결합 측정치 — 개별 요인을 곱하지 않고 현실적인 범위를 잡아 주는 닻.
+   아래 PREF·ANCHOR 값은 기본값이고, loadData() 가 data/analysis.json 의 최신 값으로 덮어쓴다. */
 const ANCHOR = { hot:1.146, cold:0.948, gap:0.21 };
 
 /* ═══════════════ 조합 프로파일 ═══════════════ */
