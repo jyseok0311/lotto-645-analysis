@@ -180,7 +180,7 @@ footer a{color:var(--cool)}
 </nav>
 <div class="wrap">
 <header>
-  <div class="eyebrow">동행복권 로또 6/45 · 1,241회차 분석 기반</div>
+  <div class="eyebrow">동행복권 로또 6/45 · <span data-v="a.meta.draws" data-f="int">1,254</span>회차 분석 기반</div>
   <h1>비인기 조합 추첨기</h1>
   <p class="sub">당첨 확률은 어떤 조합이든 8,145,060분의 1로 같습니다. 이 추첨기가 바꾸는 건 확률이 아니라 <strong>당첨됐을 때 몇 명과 나눠 갖는가</strong>입니다. 24년치 데이터에서 사람들이 잘 고르지 않는 것으로 확인된 조합 형태만 골라 뽑습니다.</p>
   <div class="roundbar">
@@ -209,16 +209,16 @@ footer a{color:var(--cool)}
   <div class="shead"><span class="snum">조건</span><h2>무엇을 기준으로 거르는가</h2></div>
   <div class="panel">
     <div class="scroller"><table>
-      <thead><tr><th>조건</th><th>근거 (1,241회차 선호도)</th><th>뜻</th></tr></thead>
+      <thead><tr><th>조건</th><th>근거 (과거 회차의 선호도)</th><th>뜻</th></tr></thead>
       <tbody>
-        <tr><td>6개 합계 165 이상</td><td class="n">합계 171+ → 0.894</td><td>합계가 낮은 조합에 사람이 몰린다</td></tr>
-        <tr><td>32번 이상 2개 이상</td><td class="n">번호크기 상관 r = −0.510</td><td>달력에 없는 번호는 덜 선택된다</td></tr>
-        <tr><td>최대−최소 폭 33 이상</td><td class="n">폭 20 이하 → 1.131</td><td>좁게 몰린 조합이 인기다</td></tr>
-        <tr><td>용지 인접칸 1~2쌍</td><td class="n">인접 0개 → 1.065 / 3개+ → 1.096</td><td>흩뿌리지도, 도형을 그리지도 않는 중간지대</td></tr>
+        <tr><td>6개 합계 165 이상</td><td class="n">합계 171+ → <span data-v="a.feats.4.rr" data-f="f3">0.896</span></td><td>합계가 낮은 조합에 사람이 몰린다</td></tr>
+        <tr><td>32번 이상 2개 이상</td><td class="n">번호크기 상관 r = <span data-v="a.pref.corr" data-f="f3">−0.502</span></td><td>달력에 없는 번호는 덜 선택된다</td></tr>
+        <tr><td>최대−최소 폭 33 이상</td><td class="n">폭 20 이하 → <span data-v="a.feats.5.rr" data-f="f3">1.131</span></td><td>좁게 몰린 조합이 인기다</td></tr>
+        <tr><td>용지 인접칸 1~2쌍</td><td class="n">인접 0개 → <span data-v="a.slip.0.rr" data-f="f3">1.065</span> / 3개+ → <span data-v="a.slip.3.rr" data-f="f3">1.097</span></td><td>흩뿌리지도, 도형을 그리지도 않는 중간지대</td></tr>
       </tbody>
     </table></div>
     <p class="note">선호도 1.00이 무작위 선택과 같은 수준입니다. 1보다 크면 그 형태를 고르는 사람이 많다는 뜻이고, 당첨 시 당첨금을 더 많이 나눠야 합니다. 네 조건을 모두 만족하는 조합은 8,145,060개 중 <b>448,112개(5.50%)</b>입니다 — 후보가 44만 개나 되므로 특정 번호로 쏠리지 않습니다.</p>
-    <p class="note">실제 검증: 이 조건에 부합했던 과거 53개 회차의 1등 당첨자 수는 무작위 기대치의 <b>0.861배</b>였습니다(95% 신뢰구간 0.78~0.95, p = 0.0032). 같은 1등이라도 경쟁자가 약 14% 적었다는 뜻입니다.</p>
+    <p class="note">실제 검증: 이 네 조건에 모두 부합했던 과거 <span data-v="a.pickerRule.n" data-f="int">67</span>개 회차의 1등 당첨자 수는 무작위 기대치의 <b><span data-v="a.pickerRule.rr" data-f="f3">0.900</span>배</b>였습니다(95% 신뢰구간 <span data-v="a.pickerRule.lo" data-f="f2">0.83</span>~<span data-v="a.pickerRule.hi" data-f="f2">0.98</span>, p = <span data-v="a.pickerRule.p" data-f="p">0.018</span>). 같은 1등이라도 경쟁자가 약 <span data-v="a.pickerRule.rr" data-f="fewer">10%</span> 적었다는 뜻입니다.</p>
   </div>
 </section>
 
@@ -256,8 +256,8 @@ footer a{color:var(--cool)}
 </section>
 
 <footer>
-  분석 근거: <a id="reportLink" href="../report/">로또 1241회 전수 분석 리포트</a> ·
-  데이터 출처: 동행복권 공식 추첨결과 API (1~1,241회차, 누락 0건) · 장비 사양: 동행복권 「로또645_추첨장비」·「로또645_추첨방법」
+  분석 근거: <a id="reportLink" href="../report/">전수 분석 리포트</a> ·
+  데이터 출처: 동행복권 공식 추첨결과 API (1~<span data-v="a.meta.draws" data-f="int">1,254</span>회차, 누락 0건) · 장비 사양: 동행복권 「로또645_추첨장비」·「로또645_추첨방법」
 </footer>
 </div>
 
