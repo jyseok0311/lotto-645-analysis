@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="로또 용지를 찍거나 올리면 QR·OCR로 번호를 판독하고, 1~1241회차 전수 분석 기준으로 당첨 여부와 조합 인기도를 즉시 계산한다. 사진은 브라우저 밖으로 나가지 않는다.">
+<meta name="description" content="로또 용지를 찍거나 올리면 QR·OCR로 번호를 판독하고, 전 회차 추첨 결과와 대조해 당첨 여부를, 1~1241회차 분석 기준으로 조합 인기도를 즉시 계산한다. 사진은 브라우저 밖으로 나가지 않는다.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="로또 용지 스마트 판독">
 <meta property="og:description" content="사진 한 장으로 번호를 읽고, 당첨 여부와 조합 인기도를 전수 분석 기준으로 계산한다.">
@@ -261,7 +261,7 @@ footer dd{margin:0; color:var(--ink-2)}
 <header>
   <div class="eyebrow">용지 판독 · QR 우선 · OCR 폴백 · 전 과정 브라우저 내 처리</div>
   <h1>사진 한 장으로<br>번호를 읽고, 조합을 진단한다.</h1>
-  <p class="sub">용지의 QR을 먼저 읽고, 실패하면 OCR로 숫자를 뜯어낸다. 판독한 번호는 1~1,241회차 전수 데이터에 바로 대조해 <strong>당첨 여부</strong>와, 리포트에서 측정한 <strong>조합 인기도</strong>&mdash;같은 번호를 몇 명이나 골랐을지&mdash;를 계산한다.</p>
+  <p class="sub">용지의 QR을 먼저 읽고, 실패하면 OCR로 숫자를 뜯어낸다. 판독한 번호는 지금까지의 전 회차 추첨 결과에 바로 대조해 <strong>당첨 여부</strong>와, 리포트에서 측정한 <strong>조합 인기도</strong>&mdash;같은 번호를 몇 명이나 골랐을지&mdash;를 계산한다.</p>
 </header>
 
 <!-- ══════════ 1. 입력 ══════════ -->
@@ -347,7 +347,7 @@ footer dd{margin:0; color:var(--ink-2)}
 
 <section id="secHist2" hidden>
   <div class="shead"><h2>역대 대조</h2><span class="snum">05</span><span class="spacer"></span>
-    <span class="snum">1~1,241회차 전 회차와 맞대본 결과</span></div>
+    <span class="snum">전 회차와 맞대본 결과</span></div>
   <div id="histBody"></div>
 </section>
 

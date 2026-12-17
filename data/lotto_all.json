@@ -43433,5 +43433,460 @@
   },
   "totalWinners": 2893115,
   "totalPrize": 60959044746
+ },
+ {
+  "draw": 1242,
+  "date": "2026-09-19",
+  "numbers": [
+   2,
+   4,
+   10,
+   16,
+   31,
+   41
+  ],
+  "bonus": 9,
+  "rank1": {
+   "winners": 9,
+   "prize": 3281029250
+  },
+  "rank2": {
+   "winners": 104,
+   "prize": 47322538
+  },
+  "rank3": {
+   "winners": 3206,
+   "prize": 1535105
+  },
+  "rank4": {
+   "winners": 165377,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2729145,
+   "prize": 5000
+  },
+  "totalWinners": 2897841,
+  "totalPrize": 61286928832
+ },
+ {
+  "draw": 1243,
+  "date": "2026-09-26",
+  "numbers": [
+   9,
+   18,
+   24,
+   38,
+   43,
+   44
+  ],
+  "bonus": 35,
+  "rank1": {
+   "winners": 12,
+   "prize": 2592525282
+  },
+  "rank2": {
+   "winners": 115,
+   "prize": 45087397
+  },
+  "rank3": {
+   "winners": 3591,
+   "prize": 1443902
+  },
+  "rank4": {
+   "winners": 174306,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2853501,
+   "prize": 5000
+  },
+  "totalWinners": 3031525,
+  "totalPrize": 64463211121
+ },
+ {
+  "draw": 1244,
+  "date": "2026-10-03",
+  "numbers": [
+   1,
+   13,
+   18,
+   26,
+   34,
+   38
+  ],
+  "bonus": 25,
+  "rank1": {
+   "winners": 18,
+   "prize": 1604686625
+  },
+  "rank2": {
+   "winners": 80,
+   "prize": 60175749
+  },
+  "rank3": {
+   "winners": 3731,
+   "prize": 1290287
+  },
+  "rank4": {
+   "winners": 179216,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2848954,
+   "prize": 5000
+  },
+  "totalWinners": 3031999,
+  "totalPrize": 61718049967
+ },
+ {
+  "draw": 1245,
+  "date": "2026-10-10",
+  "numbers": [
+   4,
+   5,
+   25,
+   28,
+   32,
+   42
+  ],
+  "bonus": 12,
+  "rank1": {
+   "winners": 10,
+   "prize": 3006515775
+  },
+  "rank2": {
+   "winners": 91,
+   "prize": 55064392
+  },
+  "rank3": {
+   "winners": 3102,
+   "prize": 1615365
+  },
+  "rank4": {
+   "winners": 163177,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2786728,
+   "prize": 5000
+  },
+  "totalWinners": 2953108,
+  "totalPrize": 62179369652
+ },
+ {
+  "draw": 1246,
+  "date": "2026-10-17",
+  "numbers": [
+   16,
+   22,
+   23,
+   24,
+   27,
+   28
+  ],
+  "bonus": 6,
+  "rank1": {
+   "winners": 16,
+   "prize": 1881025430
+  },
+  "rank2": {
+   "winners": 64,
+   "prize": 78376060
+  },
+  "rank3": {
+   "winners": 3350,
+   "prize": 1497334
+  },
+  "rank4": {
+   "winners": 155108,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2608922,
+   "prize": 5000
+  },
+  "totalWinners": 2767460,
+  "totalPrize": 60928553620
+ },
+ {
+  "draw": 1247,
+  "date": "2026-10-24",
+  "numbers": [
+   8,
+   14,
+   21,
+   22,
+   42,
+   45
+  ],
+  "bonus": 24,
+  "rank1": {
+   "winners": 8,
+   "prize": 3637439250
+  },
+  "rank2": {
+   "winners": 74,
+   "prize": 65539446
+  },
+  "rank3": {
+   "winners": 2983,
+   "prize": 1625853
+  },
+  "rank4": {
+   "winners": 154703,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2591204,
+   "prize": 5000
+  },
+  "totalWinners": 2748972,
+  "totalPrize": 59490522503
+ },
+ {
+  "draw": 1248,
+  "date": "2026-10-31",
+  "numbers": [
+   16,
+   18,
+   27,
+   36,
+   38,
+   42
+  ],
+  "bonus": 22,
+  "rank1": {
+   "winners": 15,
+   "prize": 1933658450
+  },
+  "rank2": {
+   "winners": 91,
+   "prize": 53122485
+  },
+  "rank3": {
+   "winners": 3265,
+   "prize": 1480597
+  },
+  "rank4": {
+   "winners": 167745,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2723467,
+   "prize": 5000
+  },
+  "totalWinners": 2894583,
+  "totalPrize": 60677757090
+ },
+ {
+  "draw": 1249,
+  "date": "2026-11-07",
+  "numbers": [
+   2,
+   11,
+   16,
+   25,
+   34,
+   35
+  ],
+  "bonus": 14,
+  "rank1": {
+   "winners": 14,
+   "prize": 2025045509
+  },
+  "rank2": {
+   "winners": 93,
+   "prize": 50807594
+  },
+  "rank3": {
+   "winners": 3550,
+   "prize": 1331016
+  },
+  "rank4": {
+   "winners": 162101,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2634961,
+   "prize": 5000
+  },
+  "totalWinners": 2800719,
+  "totalPrize": 59080705168
+ },
+ {
+  "draw": 1250,
+  "date": "2026-11-14",
+  "numbers": [
+   1,
+   5,
+   18,
+   23,
+   27,
+   28
+  ],
+  "bonus": 8,
+  "rank1": {
+   "winners": 9,
+   "prize": 3103164459
+  },
+  "rank2": {
+   "winners": 100,
+   "prize": 46547467
+  },
+  "rank3": {
+   "winners": 3120,
+   "prize": 1491906
+  },
+  "rank4": {
+   "winners": 156721,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2658318,
+   "prize": 5000
+  },
+  "totalWinners": 2818268,
+  "totalPrize": 58365613551
+ },
+ {
+  "draw": 1251,
+  "date": "2026-11-21",
+  "numbers": [
+   14,
+   18,
+   19,
+   29,
+   40,
+   45
+  ],
+  "bonus": 1,
+  "rank1": {
+   "winners": 14,
+   "prize": 2068843286
+  },
+  "rank2": {
+   "winners": 96,
+   "prize": 50284386
+  },
+  "rank3": {
+   "winners": 2851,
+   "prize": 1693196
+  },
+  "rank4": {
+   "winners": 146963,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2505977,
+   "prize": 5000
+  },
+  "totalWinners": 2655901,
+  "totalPrize": 58496443856
+ },
+ {
+  "draw": 1252,
+  "date": "2026-11-28",
+  "numbers": [
+   9,
+   19,
+   23,
+   28,
+   33,
+   44
+  ],
+  "bonus": 43,
+  "rank1": {
+   "winners": 16,
+   "prize": 1759099758
+  },
+  "rank2": {
+   "winners": 84,
+   "prize": 55844437
+  },
+  "rank3": {
+   "winners": 3704,
+   "prize": 1266451
+  },
+  "rank4": {
+   "winners": 166907,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2692452,
+   "prize": 5000
+  },
+  "totalWinners": 2863163,
+  "totalPrize": 59335073340
+ },
+ {
+  "draw": 1253,
+  "date": "2026-12-05",
+  "numbers": [
+   6,
+   12,
+   16,
+   20,
+   32,
+   41
+  ],
+  "bonus": 18,
+  "rank1": {
+   "winners": 16,
+   "prize": 1681434985
+  },
+  "rank2": {
+   "winners": 89,
+   "prize": 50380075
+  },
+  "rank3": {
+   "winners": 3799,
+   "prize": 1180265
+  },
+  "rank4": {
+   "winners": 167446,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2664568,
+   "prize": 5000
+  },
+  "totalWinners": 2835918,
+  "totalPrize": 57565753170
+ },
+ {
+  "draw": 1254,
+  "date": "2026-12-12",
+  "numbers": [
+   24,
+   33,
+   36,
+   39,
+   41,
+   43
+  ],
+  "bonus": 23,
+  "rank1": {
+   "winners": 20,
+   "prize": 1465062394
+  },
+  "rank2": {
+   "winners": 74,
+   "prize": 65993802
+  },
+  "rank3": {
+   "winners": 3058,
+   "prize": 1596973
+  },
+  "rank4": {
+   "winners": 148633,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2515062,
+   "prize": 5000
+  },
+  "totalWinners": 2666847,
+  "totalPrize": 59075292662
  }
 ]

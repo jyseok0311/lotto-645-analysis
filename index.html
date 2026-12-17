@@ -182,7 +182,7 @@ footer dd{margin:0; color:var(--ink-2)}
     <div class="st"><div class="k">무작위성 검정</div><div class="v">10 / 10</div><div class="d">전부 통과. 최소 p = 0.287</div></div>
     <div class="st"><div class="k">번호 크기 × 선호도</div><div class="v">−0.510</div><div class="d">작은 번호일수록 많이 고른다 (p = 1.0e−4)</div></div>
     <div class="st"><div class="k">기대 당첨금 격차</div><div class="v">21%</div><div class="d">인기 유형과 한산한 유형 사이</div></div>
-    <div class="st"><div class="k">검출 한계</div><div class="v">편향 15%</div><div class="d">그 아래는 24년치로도 판정 불가</div></div>
+    <div class="st"><div class="k">검출 한계</div><div class="v">편향 15%</div><div class="d">편향 방향을 아는 경우. 무작위 패턴이면 약 22%</div></div>
   </div>
 
   <p class="p"><strong>추첨 자체에는 패턴이 없다.</strong> 번호별 균등성, 홀짝 구성, 합계 분포, 연속번호, 회차 간 독립성, 시대별 변화, 주기성, 재출현 간격, 조합 중복 &mdash; 열 가지 검정이 모두 무작위 가설과 일치했다. 최다 34번(186회)과 최소 9번(136회)의 차이도 다중비교를 보정하면 p = 0.92다.</p>
@@ -233,7 +233,7 @@ footer dd{margin:0; color:var(--ink-2)}
 <footer>
   <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase">데이터 및 방법</div>
   <dl>
-    <dt>출처</dt><dd>동행복권 공식 추첨결과 API (<span class="n">dhlottery.co.kr/lt645</span>) — 1~1,241회차 전수, 누락 0건</dd>
+    <dt>출처</dt><dd>동행복권 공식 추첨결과 API (<span class="n">dhlottery.co.kr/lt645</span>) — 분석은 1~1,241회차 전수(누락 0건) 기준. 데이터 파일은 그 이후 회차도 계속 갱신</dd>
     <dt>장비</dt><dd>동행복권 「로또645_추첨장비」·「로또645_추첨방법」 공개 자료</dd>
     <dt>데이터</dt><dd><a href="data/lotto_all.csv">lotto_all.csv</a> · <a href="data/lotto_all.json">lotto_all.json</a> · <a href="data/number_stats.csv">number_stats.csv</a></dd>
     <dt>문서</dt><dd><a href="docs/analysis-report.md">분석 보고서</a> · <a href="docs/simulation-report.md">시뮬레이션 보고서</a> · <a href="docs/ball-tolerance-analysis.txt">허용오차 분석</a></dd>
