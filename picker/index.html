@@ -432,12 +432,17 @@ renderGames();
 
 /* ═══════════ 캔버스 3D 투영 렌더러 (구형 챔버 + 회전링) ═══════════ */
 const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
-const PITCH=.28, CAMD=1.35, F=980;
+// 좁은 화면에서는 캔버스를 세로로 길게 잡아, 같은 화면 폭에서 공이 두 배쯤 크게 보이게 한다
+const MOBILE = matchMedia("(max-width:620px)").matches;
+if (MOBILE) { cv.width = 600; cv.height = 700; }
+const PITCH=.28, CAMD=1.35, F = MOBILE ? 1230 : 980;
+const TRAY = MOBILE ? { h:84, r:28, step:66, x0:150, num:21, lab:15 } : { h:66, r:21, step:54, x0:112, num:16, lab:12 };
+const CY = () => cv.height/2 + (MOBILE ? TRAY.h/2 : 0);
 function project(x,y,z){
   const cy=Math.cos(PITCH), sy=Math.sin(PITCH);
   const depth = y*cy + z*sy + CAMD;
   const up = -y*sy + z*cy;
-  return { sx: cv.width/2 + F*x/depth, sy: cv.height/2 - F*up/depth, d: depth, s: F/depth };
+  return { sx: cv.width/2 + F*x/depth, sy: CY() - F*up/depth, d: depth, s: F/depth };
 }
 function circle3(radius, zz, style, width, dash){
   ctx.beginPath();
@@ -481,18 +486,18 @@ function drawScene(sim, drawn, ang){
   }
   if(drawn.length){
     ctx.fillStyle=cs.getPropertyValue("--surface").trim();
-    ctx.globalAlpha=.85; ctx.fillRect(0,0,cv.width,66); ctx.globalAlpha=1;
-    ctx.beginPath(); ctx.moveTo(0,66); ctx.lineTo(cv.width,66);
+    ctx.globalAlpha=.85; ctx.fillRect(0,0,cv.width,TRAY.h); ctx.globalAlpha=1;
+    ctx.beginPath(); ctx.moveTo(0,TRAY.h); ctx.lineTo(cv.width,TRAY.h);
     ctx.strokeStyle=cs.getPropertyValue("--rule").trim(); ctx.lineWidth=1; ctx.stroke();
-    ctx.fillStyle=ink3; ctx.font="400 12px 'IBM Plex Mono', monospace";
-    ctx.textAlign="left"; ctx.textBaseline="middle"; ctx.fillText("추첨된 번호", 20, 33);
+    ctx.fillStyle=ink3; ctx.font="400 "+TRAY.lab+"px 'IBM Plex Mono', monospace";
+    ctx.textAlign="left"; ctx.textBaseline="middle"; ctx.fillText("추첨된 번호", 20, TRAY.h/2);
   }
   drawn.forEach(function(n,k){
-    const x=112+k*54, y=33, r=21;
+    const x=TRAY.x0+k*TRAY.step, y=TRAY.h/2, r=TRAY.r;
     const g=ctx.createRadialGradient(x-7,y-8,3,x,y,r);
     g.addColorStop(0,"#ffffff"); g.addColorStop(.32,ballColor(n)); g.addColorStop(1,"rgba(0,0,0,.42)");
     ctx.beginPath(); ctx.arc(x,y,r,0,6.284); ctx.fillStyle=g; ctx.fill();
-    ctx.fillStyle="#15181c"; ctx.font="500 16px 'IBM Plex Mono', monospace";
+    ctx.fillStyle="#15181c"; ctx.font="500 "+TRAY.num+"px 'IBM Plex Mono', monospace";
     ctx.textAlign="center"; ctx.textBaseline="middle"; ctx.fillText(String(n),x,y+1);
   });
 }
