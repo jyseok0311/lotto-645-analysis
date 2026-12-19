@@ -43888,5 +43888,40 @@
   },
   "totalWinners": 2666847,
   "totalPrize": 59075292662
+ },
+ {
+  "draw": 1255,
+  "date": "2026-12-19",
+  "numbers": [
+   4,
+   14,
+   16,
+   23,
+   31,
+   45
+  ],
+  "bonus": 27,
+  "rank1": {
+   "winners": 14,
+   "prize": 2038660849
+  },
+  "rank2": {
+   "winners": 73,
+   "prize": 65162676
+  },
+  "rank3": {
+   "winners": 3266,
+   "prize": 1456484
+  },
+  "rank4": {
+   "winners": 165982,
+   "prize": 50000
+  },
+  "rank5": {
+   "winners": 2604574,
+   "prize": 5000
+  },
+  "totalWinners": 2773909,
+  "totalPrize": 59376973978
  }
 ]
